@@ -10,3 +10,5 @@
 
 ### 3.自动控制电热毯开关
 [blanket.lua](blanket.lua) 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
